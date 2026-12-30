@@ -1,0 +1,8 @@
+datasets
+tokenizers
+sentencepiece
+tiktoken
+indic-nlp-library
+pandas
+seaborn
+matplotlib
